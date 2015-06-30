@@ -1,3 +1,15 @@
 # 1.0
 
-# Allow overriding setter for coercion and getter for presentation (works already). Optional: in setup, write directly to @fields and in sync, read directly from @fields, so they don't interfere.
+# Scalar support?
+
+```ruby
+class ImageForm < Reform::Form
+    property :image, :scalar => true do
+      validates :size,  numericality: { less_than: 10 }
+      validates :length, numericality: { greater_than: 1 } # TODO: make better validators and remove AM::Validators at some point.
+    end
+  end
+```
+
+# DONE
+* Allow overriding setter for coercion and getter for presentation (works already). Optional: in setup, write directly to @fields and in sync, read directly from @fields, so they don't interfere.
