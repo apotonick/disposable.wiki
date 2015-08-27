@@ -1,5 +1,8 @@
 # 1.0
 
+* `:setter_default` and `:setup_default`. First is applied in `twin.name = nil`.
+
+
 # Scalar support?
 
 ```ruby
