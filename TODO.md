@@ -1,6 +1,7 @@
 # 1.0
 
 * `:setter_default` and `:setup_default`. First is applied in `twin.name = nil`.
+this can be implemented via `:setter` which would also allow things like "nullify".
 
 
 # Scalar support?
